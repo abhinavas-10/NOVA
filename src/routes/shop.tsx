@@ -332,8 +332,8 @@ function ShopPage() {
               />
             ) : view === "grid" ? (
               <div className="grid grid-cols-2 gap-x-4 gap-y-12 sm:gap-x-6 md:grid-cols-3 xl:grid-cols-4">
-                {results.map((p) => (
-                  <ProductCard key={p.id} product={p} />
+                {results.map((p, index) => (
+                  <ProductCard key={p.id} product={p} priority={index < 2} />
                 ))}
               </div>
             ) : (

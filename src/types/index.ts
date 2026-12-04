@@ -5,6 +5,7 @@ export type CategorySlug =
   | "streetwear"
   | "sneakers"
   | "accessories"
+  | "outerwear"
   | "jackets"
   | "hoodies"
   | "t-shirts"

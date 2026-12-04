@@ -8,6 +8,8 @@ export const categories: Category[] = [
   { id: "c4", slug: "streetwear", name: "Streetwear", description: "Graphic-led pieces built for the street and the archive." },
   { id: "c5", slug: "sneakers", name: "Sneakers", description: "Runners, courts and lows engineered for urban distance." },
   { id: "c6", slug: "accessories", name: "Accessories", description: "Bags, caps and hardware that finish the system." },
+  { id: "c7", slug: "outerwear", name: "Outerwear", description: "Technical shells and considered outer layers." },
+  { id: "c8", slug: "hoodies", name: "Hoodies", description: "Heavyweight comfort for everyday wear." },
 ];
 
 export const SIZES = ["XS", "S", "M", "L", "XL", "XXL"];

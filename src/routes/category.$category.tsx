@@ -292,6 +292,7 @@ function CategoryPage() {
           {products.length > 0 ? (
             <ProductGrid
               products={products}
+              priorityCount={2}
             />
           ) : (
             <EmptyState

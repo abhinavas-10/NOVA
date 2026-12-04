@@ -3,6 +3,7 @@ import { SiteLayout } from "@/components/nova/SiteLayout";
 import { EmptyState } from "@/components/nova/primitives";
 import { useShop } from "@/store/shop";
 import { productService } from "@/services/api";
+import { responsiveImageProps } from "@/lib/cloudinary";
 import { formatDate, inr } from "@/lib/format";
 
 export const Route = createFileRoute("/account")({
@@ -113,8 +114,10 @@ function AccountPage() {
                 <Link key={p.id} to="/product/$id" params={{ id: p.id }} className="group">
                   <img
                     src={p.images[0]}
+                    {...responsiveImageProps(p.images[0] ?? "", "128px")}
                     alt={p.name}
                     loading="lazy"
+                    decoding="async"
                     className="aspect-[3/4] w-full object-cover transition-transform duration-500 group-hover:scale-105"
                   />
                   <p className="mt-3 truncate text-xs uppercase tracking-widest">{p.name}</p>

@@ -16,6 +16,14 @@ import type { Product } from "@/types";
 
 export const Route = createFileRoute("/")({
   head: () => ({
+    links: [
+      {
+        rel: "preload",
+        as: "image",
+        href: IMG.heroImg,
+        fetchPriority: "high",
+      },
+    ],
     meta: [
       {
         title: "NØVA — Wear Your Era | Premium Streetwear",

@@ -289,6 +289,11 @@ const CATEGORY_ALIASES:
     "street",
   ],
 
+  outerwear: [
+    "jackets",
+    "outerwear",
+  ],
+
   accessories: [
     "accessories",
     "accessory",
